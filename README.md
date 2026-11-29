@@ -1,8 +1,8 @@
-# Báo cáo Bài tập lớn: Hợp đồng thông minh Crowdfunding
+# Bài tập lớn Chuỗi khối và công nghệ sổ cái phân tán: Hợp đồng thông minh Crowdfunding
 
 > **Đề bài:** Viết hợp đồng thông minh "crowdfunding" có mục tiêu và hạn thời gian.
 >
-> **Sinh viên thực hiện:** _(Họ tên – MSSV – Lớp)_
+> **Sinh viên thực hiện:** _Nguyễn Phú Nguyên, Hà Khôi Nguyên, Trần Thế Nhân, Đoàn Xuân Nhật_
 
 ---
 
