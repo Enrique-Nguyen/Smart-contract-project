@@ -27,6 +27,25 @@
 					{
 						"indexed": true,
 						"internalType": "address",
+						"name": "owner",
+						"type": "address"
+					},
+					{
+						"indexed": false,
+						"internalType": "uint256",
+						"name": "totalRaised",
+						"type": "uint256"
+					}
+				],
+				"name": "Cancelled",
+				"type": "event"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": true,
+						"internalType": "address",
 						"name": "contributor",
 						"type": "address"
 					},
@@ -77,6 +96,26 @@
 				],
 				"name": "Withdrawn",
 				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "cancel",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "cancelled",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
 			},
 			{
 				"inputs": [],
@@ -251,11 +290,11 @@
 	},
 	"sources": {
 		"Crowdfunding.sol": {
-			"keccak256": "0x835e23f90ec5a6ab94712662c32874a14a90649194a73f8b82431238cab548e8",
+			"keccak256": "0x555238f872d34ce2d7e712442b31671c0d272f1c2dbad4dc484caa0967d29753",
 			"license": "MIT",
 			"urls": [
-				"bzz-raw://cef096832ae34f0cea2bd5d74b55eb2abe1478bc83065ca0646b742e1be4a97d",
-				"dweb:/ipfs/QmbtbeTVFcWSw1Y6VFqF4kfDyP1GwRnQmkAp6a9KP5nput"
+				"bzz-raw://9f7304156b7fdafa941ff176e4438a8f14bf37bde150223faeded55101d06b68",
+				"dweb:/ipfs/QmUsHbhEEAyeaD9kPiHo6QfxMuGm1rj1R4H34B5cV5qWwo"
 			]
 		}
 	},
